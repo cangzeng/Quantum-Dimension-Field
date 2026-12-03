@@ -15,13 +15,13 @@ topological sector decomposition, and interpolation rigidity.
 | E | Quantum Dimension Field E; Gauge--Gravity Correspondence under Dimension-Field and Transversality Constraints | [10.5281/zenodo.24766057](https://doi.org/10.5281/zenodo.24766057) | 2026 | Gauge–gravity correspondence under dimension-field and transversality constraints |
 | F | Quantum Dimension Field F - Spectral Theory of the Dynamic Dimension Operator, Renormalization-Group Flow, and a Testability Protocol | [10.5281/zenodo.24766177](https://doi.org/10.5281/zenodo.24766177) | 2026 | Spectral theory of the dynamic dimension operator; renormalization-group flow; testability protocol |
 | G | Quantum Dimension Field G - A Quantum-Gravity Dimension Realization with a Decidable Ledger | [10.5281/zenodo.24766391](https://doi.org/10.5281/zenodo.24766391) | 2026 | Quantum-gravity dimension realization with a decidable ledger |
-| H | Quantum Dimension Field H - Formal Construction of the Quantum Dynamic Dimension Field, Noise Constraints, and Testable Predictions | — (no DOI yet; see note) | 2026 | Formal construction of the quantum dynamic dimension field; noise constraints; testable predictions |
+| H | Quantum Dimension Field H - Formal Construction of the Quantum Dynamic Dimension Field, Noise Constraints, and Testable Predictions | [10.5281/zenodo.24768182](https://doi.org/10.5281/zenodo.24768182) | 2026 | Formal construction of the quantum dynamic dimension field; noise constraints; testable predictions |
 | I | Quantum Dimension Field I - Theta-Resolved Topological Sector Decomposition, Obstruction Theorems for Closed-Gauge-System Path Integrals, Tomographic Reconstruction, and a Complexity Honesty Ledger | [10.5281/zenodo.24768435](https://doi.org/10.5281/zenodo.24768435) | 2026 | Theta-resolved topological sector decomposition; obstruction theorems for closed-gauge-system path integrals; tomographic reconstruction; complexity honesty ledger |
 | J | Quantum Dimension Field J - The Exact Threshold of Interpolation Rigidity, Sampling Uniqueness, the Nyquist--Carlson Barrier, and Adjudication of Three Load-Bearing Claims | [10.5281/zenodo.24782251](https://doi.org/10.5281/zenodo.24782251) | 2026 | Exact threshold of interpolation rigidity; sampling uniqueness; Nyquist–Carlson barrier; adjudication of three load-bearing claims |
 
 The DOI lines were taken from the `DOI.txt` in each paper's own working folder, not
-reconstructed. Paper H's `DOI.txt` was empty as of 2026-12-03, so no DOI is claimed
-for H; when its deposit is minted the table gets the number, not a guess.
+reconstructed. Paper H's DOI was supplied on 2026-12-03 after its deposit was minted
+and has been written back into its working folder's `DOI.txt`.
 
 The eight earlier deposits in this repository (the "Quantum Dimensional Field"
 spelling, plus "Topological Paradigm in Closed Systems" and the Part B spin-off) were
