@@ -1,60 +1,29 @@
-## Quantum Dimension Field 
+# Quantum Dimension Field
 
+A ten-paper series (A–J, 2026) on the quantum dimension field: dimension-restricted
+geometry, braided-group renormalization, axiom systems for quantum spacetime
+backgrounds, fibered-category constructions, gauge–gravity correspondence, spectral
+theory of the dynamic dimension operator, decidable ledgers, noise constraints,
+topological sector decomposition, and interpolation rigidity.
 
+| # | Title | DOI (current deposit) | Year | Core content |
+|---|-------|-----------------------|------|--------------|
+| A | Quantum Dimension Field A; Connection Constraints on Dimension-Restricted Geometry, Characteristic-Class Degeneration, and a Cross-Scale Verification Framework | [10.5281/zenodo.24764458](https://doi.org/10.5281/zenodo.24764458) | 2026 | Connection constraints on dimension-restricted geometry; characteristic-class degeneration; cross-scale verification framework |
+| B | Quantum Dimension Field B; Dimensional Renormalization Phase Transitions in a Braided-Group Representation Framework and the Theory of External Ledger Constraints | [10.5281/zenodo.24764726](https://doi.org/10.5281/zenodo.24764726) | 2026 | Dimensional renormalization phase transitions in a braided-group representation framework; external ledger constraint theory |
+| C | Quantum Dimension Field C; An Axiom System for a Unified Description of Quantum Spacetime Backgrounds, Conservation Boundaries, and Falsifiable Interfaces | [10.5281/zenodo.24765006](https://doi.org/10.5281/zenodo.24765006) | 2026 | Axiom system for a unified description of quantum spacetime backgrounds; conservation boundaries; falsifiable interfaces |
+| D | Quantum Dimension Field D; A Quantum Spacetime Theory in the Fibered-Category Framework | [10.5281/zenodo.24765490](https://doi.org/10.5281/zenodo.24765490) | 2026 | Quantum spacetime theory in the fibered-category framework |
+| E | Quantum Dimension Field E; Gauge--Gravity Correspondence under Dimension-Field and Transversality Constraints | [10.5281/zenodo.24766057](https://doi.org/10.5281/zenodo.24766057) | 2026 | Gauge–gravity correspondence under dimension-field and transversality constraints |
+| F | Quantum Dimension Field F - Spectral Theory of the Dynamic Dimension Operator, Renormalization-Group Flow, and a Testability Protocol | [10.5281/zenodo.24766177](https://doi.org/10.5281/zenodo.24766177) | 2026 | Spectral theory of the dynamic dimension operator; renormalization-group flow; testability protocol |
+| G | Quantum Dimension Field G - A Quantum-Gravity Dimension Realization with a Decidable Ledger | [10.5281/zenodo.24766391](https://doi.org/10.5281/zenodo.24766391) | 2026 | Quantum-gravity dimension realization with a decidable ledger |
+| H | Quantum Dimension Field H - Formal Construction of the Quantum Dynamic Dimension Field, Noise Constraints, and Testable Predictions | — (no DOI yet; see note) | 2026 | Formal construction of the quantum dynamic dimension field; noise constraints; testable predictions |
+| I | Quantum Dimension Field I - Theta-Resolved Topological Sector Decomposition, Obstruction Theorems for Closed-Gauge-System Path Integrals, Tomographic Reconstruction, and a Complexity Honesty Ledger | [10.5281/zenodo.24768435](https://doi.org/10.5281/zenodo.24768435) | 2026 | Theta-resolved topological sector decomposition; obstruction theorems for closed-gauge-system path integrals; tomographic reconstruction; complexity honesty ledger |
+| J | Quantum Dimension Field J - The Exact Threshold of Interpolation Rigidity, Sampling Uniqueness, the Nyquist--Carlson Barrier, and Adjudication of Three Load-Bearing Claims | [10.5281/zenodo.24782251](https://doi.org/10.5281/zenodo.24782251) | 2026 | Exact threshold of interpolation rigidity; sampling uniqueness; Nyquist–Carlson barrier; adjudication of three load-bearing claims |
 
-## 📖 Introduction
+The DOI lines were taken from the `DOI.txt` in each paper's own working folder, not
+reconstructed. Paper H's `DOI.txt` was empty as of 2026-12-03, so no DOI is claimed
+for H; when its deposit is minted the table gets the number, not a guess.
 
-**Summary of Quantum Dimension Field**
-
-This collection of theoretical physics papers introduces a unified quantum gravity framework through dynamic dimensional fields and categorical fiber bundle theory. It bridges quantum mechanics and general relativity, offering experimentally testable predictions via condensed matter systems, LHC data, and cosmological observations. The work achieves mathematical rigor alongside empirical validation across multiple scales.
-## 📁 Repository Directory Structure 
-
-
-      Gravity is Not a Fundamental Force
-
-A.  Quantum Dimensional Field A; Dynamic Dimensional Fields in Quantum Topological Field Theory
-
-B.  Quantum Dimensional Field B: Braided Group Structure of Quantum Spacetime.
-
-C.  Quantum Dimensional Field C: Unified Fiber Bundle Theory of Quantum Spacetime Backgrounds
-
-D.  Gravity is Not a Fundamental Force D; Quantum Entanglement and Spacetime Entropic Force.
-
-E.  Gravity is Not a Fundamental Force E; Emergent Gravity Theory Based on Quantum Mutual Information and Holographic Duality
-
-F.  Gravity is Not a Fundamental Force F; Quantum Complexity as the Emergence of Spacetime and Gravity
-
-
-
-## 📚 List of Papers
-
-
-
-###  Gravity is Not a Fundamental Force
-
-| Title | Author | Year | Abstract |
-| :--- | :--- | :--- | :--- |
-| [Quantum Dimensional Field A; Dynamic Dimensional Fields in Quantum Topological Field Theory](https://doi.org/10.5281/zenodo.16787745) |  Zhou Changzheng,Zhou Ziqing| 2025 | Quantum dimensional field; Differential categories; Homotopy parallel transport; Dimensional evolution; AdS/CFT duality; Photonic lattice; Weyl fermion;
- Topological order classification|
-| [Quantum Dimensional Field B: Braided Group Structure of Quantum Spacetime.](https://doi.org/10.5281/zenodo.16788589) |Zhou Changzheng, Zhou Ziqing | 2025  |  Quantum spacetime, Braid group, Dimension renormalization, Fractal geometry, Quantum gravity, Topological field theory, Primordial gravitational waves,
- Quantum Hall effect|
-| [Quantum Dimensional Field C: Unified Fiber Bundle Theory of Quantum Spacetime Backgrounds](https://doi.org/10.5281/zenodo.16788914) |  Zhou Changzheng,Zhou Ziqing| 2025 |   Dynamic dimension field; Categorical fiber bundle; Quantum connection conservation; Dimensional renormalization; Falsifiable experiment|
-| [Gravity is Not a Fundamental Force D; Quantum Entanglement and Spacetime Entropic Force.](https://doi.org/10.5281/zenodo.17115865) |Zhou Changzheng, Zhou Ziqing | 2025| Emergent Gravity, Quantum Entanglement, Holographic Principle, Entropic Force, Spacetime Thermodynamics|
-| [Gravity is Not a Fundamental Force E; Emergent Gravity Theory Based on Quantum Mutual Information and Holographic Duality]( https://doi.org/10.5281/zenodo.17115873) |  Zhou Changzheng,Zhou Ziqing| 2025 |  Gravity; Emergence; Holographic Principle; Entropic Force; Cosmology; Black Holes|
-| [Gravity is Not a Fundamental Force F; Quantum Complexity as the Emergence of Spacetime and Gravity.](https://doi.org/10.5281/zenodo.17118732) |Zhou Changzheng, Zhou Ziqing | 2025|Emergent gravity, Quantum mutual information, Holographic duality, Quantum many-body systems, Quantum information geometry|
-
-
-
-
-
-
-
-
-
-
-## ⁉️ Note​
-The papers collected in this repository are for academic and research purposes only.
-All rights belong to the original authors and publishers. Please use them properly.
-If you find any broken links or errors in the documents, please contact me by submitting an issue.
-
-
+The eight earlier deposits in this repository (the "Quantum Dimensional Field"
+spelling, plus "Topological Paradigm in Closed Systems" and the Part B spin-off) were
+superseded by this A–J series and were removed in the same commit that added these
+files; their Zenodo deposits are unaffected.
